@@ -1,0 +1,64 @@
+.circulo{
+    width: 200px;
+    aspect-ratio: 1/1;
+    border: solid 1px black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.circuloRojo{
+    width: 200px;
+    border: dashed 5px red;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cuadradoRosa{
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    border: solid 1px black;
+}
+.messi{
+    width: 200px;
+    height: 250px;
+    background-image: url("img/messi.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+}
+.julian{
+    width: 250px;
+    height: 250px;
+    background-image: url("img/julian.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+}
+.griezmann{
+    width: 150px;
+    height: 250px;
+    background-image: url("img/griezmann.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+}
+.scaloni{
+    width: 200px;
+    height: 250px;
+    background-image: url("img/scaloni.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+}
+.ronaldinho{
+    width: 150px;
+    height: 250px;
+    background-image: url("img/ronaldinho.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+}
